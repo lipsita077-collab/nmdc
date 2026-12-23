@@ -78,26 +78,6 @@ class _DashboardScreenState extends State<DashboardScreen>
 
   @override
   Widget build(BuildContext context) {
-    /*return Scaffold(
-      backgroundColor: background,
-      body: SafeArea(
-        child: Column(
-          children: [
-            _buildHeader(),
-
-            Expanded(
-              child: TabBarView(
-                controller: _tabController,
-                children: [
-                  _buildDashboardContent(isExternal: true),
-                  _buildDashboardContent(isExternal: false),
-                ],
-              ),
-            ),
-          ],
-        ),
-      ),
-    );*/
     return CommonScaffold(
       headerHeight: MediaQuery.sizeOf(context).height * 0.25,
       showHeader: true,
@@ -205,11 +185,14 @@ class _DashboardScreenState extends State<DashboardScreen>
       textController: _searchController,
       hintText: 'Search vehicle number...',
       textInputType: TextInputType.text,
+      textCapitalization: TextCapitalization.characters,
       textFontSize: 13,
       textColor: textColor,
       filledColor: Colors.white,
+      readOnly: true,
       borderRadius: BorderRadius.circular(9),
       isBorder: false,
+      focusedBorderColor: Colors.transparent,
       contentPadding: const EdgeInsets.symmetric(
         horizontal: 12,
         vertical: 12,

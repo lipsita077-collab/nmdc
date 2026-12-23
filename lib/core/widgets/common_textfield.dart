@@ -65,6 +65,7 @@ class CommonTextFiled extends StatelessWidget {
   final Color? errorBorderColor;
   final double? focusedBorderWidth;
   final double? focusedErrorBorderWidth;
+  final TextCapitalization? textCapitalization;
 
   const CommonTextFiled({
     super.key,
@@ -119,6 +120,7 @@ class CommonTextFiled extends StatelessWidget {
     this.errorBorderColor,
     this.focusedBorderWidth,
     this.focusedErrorBorderWidth,
+    this.textCapitalization,
   });
 
   @override
@@ -227,6 +229,7 @@ class CommonTextFiled extends StatelessWidget {
         onEditingComplete: onEditingComplete,
         textAlign: textAlign ?? TextAlign.start,
         controller: textController,
+        textCapitalization: textCapitalization ?? TextCapitalization.none,
         focusNode: focusNode,
         keyboardType: textInputType ??
             ((hasDateFormatter == true || hasTimeFormatter == true)

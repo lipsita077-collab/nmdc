@@ -15,7 +15,7 @@ import 'app_routes.dart';
 
 class AppRouter {
   static final GoRouter router = GoRouter(
-    initialLocation: AppRoutes.login,
+    initialLocation: AppRoutes.dashboard,
     /*redirect: (context, state) {
       final isLoggedIn = AuthService.isLoggedIn;
 
