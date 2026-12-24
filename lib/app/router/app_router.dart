@@ -10,6 +10,7 @@ import 'package:go_router/go_router.dart';
 import 'package:nmdc/features/dashboard/screens/dashboard_screen.dart';
 
 import '../../features/authentication/screens/login_screen.dart';
+import '../../features/vehicle_details/screens/vehicle_date_details.dart';
 import '../../features/vehicle_details/screens/vehicle_details.dart';
 import 'app_routes.dart';
 
@@ -49,6 +50,11 @@ class AppRouter {
         return VehicleDetails(
           vehicleNumber: vehicleNumber,
         );},
+      ),
+      GoRoute(
+        path: AppRoutes.vehicleDateWiseDetails,
+        name: 'vehicle-date-details',
+        builder: (context, state) => const VehicleDateDetails(),
       ),
 
     ],
